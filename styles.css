@@ -1,0 +1,86 @@
+/* General Page Styling */
+body { 
+    background-color: #f4f7f6; 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar Customization */
+.navbar {
+    padding: 0.8rem 0;
+}
+
+.navbar-brand { 
+    font-weight: 800; 
+    letter-spacing: 1px; 
+    color: #00d1b2 !important; /* Teal accent color */
+}
+
+.nav-link {
+    font-weight: 500;
+    margin-right: 15px; /* Spacing for English LTR layout */
+    transition: color 0.2s;
+}
+
+/* Statistics Cards */
+.stat-card { 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    border: none; 
+    border-radius: 15px; 
+}
+
+.stat-card:hover { 
+    transform: translateY(-8px); 
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15) !important;
+}
+
+.stat-card h6 {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+/* Table Styling */
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #dee2e6;
+    padding: 15px;
+}
+
+.table tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f1f3f5;
+}
+
+/* Typography Helpers */
+.display-6 {
+    font-size: 2.2rem;
+}
+
+.fw-bold {
+    font-weight: 700 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .stat-card {
+        margin-bottom: 1rem;
+    }
+}
